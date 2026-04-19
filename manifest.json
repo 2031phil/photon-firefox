@@ -2,7 +2,7 @@
   "manifest_version": 2,
   "name": "Photon - New Tab, New Photo",
   "description": "Beautiful photos from Philip's Photo Collection on each new tab you open.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "browser_specific_settings": {
     "gecko": {
       "id": "photon@philips-photo-collection.vercel.app",
